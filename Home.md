@@ -20,13 +20,6 @@ This library is:
 auto range = std::vector{1, 2, 3, 4, 5};
 auto [first, second, rest] = range | std::views::reverse | unpack_range::as_elements_with_rest<2>;
 ```
-Output:
-```
-first: 5
-second: 4
-rest: 3, 2, 1,
-```
-
 # Motivation
 Problem:
 
@@ -48,6 +41,13 @@ auto [first, second, rest] = range | std::views::reverse | unpack_range::as_elem
 std::print("first: {}\nsecond: {}\nrest: {}", first, second, rest);
 ```
 The above are very elegant, ergonomic, and easeful.
+
+Output:
+```
+first: 5
+second: 4
+rest: 3, 2, 1,
+```
 
 # Contents
 - as_elements // unpack n elements from a given range
