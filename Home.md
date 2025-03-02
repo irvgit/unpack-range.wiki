@@ -19,7 +19,6 @@ This library is:
 ```cpp
 auto range = std::vector{1, 2, 3, 4, 5};
 auto [first, second, rest] = range | std::views::reverse | unpack_range::as_elements_with_rest<2>;
-std::print("first: {}\nsecond: {}\nrest: {}", first, second, rest);
 ```
 Output:
 ```
